@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  text-decoration: none;
+  list-style: none;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Secciones principales */
+#encabezado {
+  width: 1600px;
+  height: 500px;
+  margin: 0 auto;
+}
+#gris {
+  width: 1523px;
+  height: 550px;
+  margin: 0 auto;
+  padding: 50px 0 0 0;
+}
+#blanca {
+  width: 1523px;
+  height: 700px;
+  margin: 0 auto;
+  padding: 50px 0 0 0;
+}
+#negra {
+  width: 1523px;
+  height: 400px;
+  margin: 0 auto;
+  padding: 50px;
+}
+footer {
+  width: 1523px;
+  height: 500px;
+  margin: 0 auto;
+  background-color: #111;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+/* Banner y menú */
+#banner {
+  position: relative;
+  width: 1523px;
+  height: 330px;
+}
+#menu {
+  width: 1523px;
+  height: 200px;
+}
+
+/* Columnas productos */
+#columna1 {
+  text-align: center;
+  width: 280px;
+  height: 370px;
+  margin: 0px 0 0px 100px;
+  float: left;
+}
+#columna2, #columna3, #columna4 {
+  text-align: center;
+  width: 260px;
+  height: 370px;
+  margin: 0px 0 0px 100px;
+  float: left;
+}
+
+/* Visión y Nosotros */
+#links {
+  width: 250px;
+  height: 300px;
+  margin: 0px 0 0 100px;
+  float: left;
+}
+#noticia {
+  width: 240px;
+  height: 300px;
+  margin: 0px 0 0 100px;
+  float: left;
+}
+#parrafo {
+  width: 500px;
+  height: 300px;
+  margin: 0px 0 0 100px;
+  float: left;
+}
+
+/* Comentarios */
+.redes {
+  width: 250px;
+  height: 250px;
+  margin: 0px 0 0 100px;
+  float: left;
+}
+#gris h1 {
+  color: aliceblue;
+}
+#negra h1 {
+  padding: 40px 0 0 0;
+}
+
+/* Footer */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+.footer-section {
+  flex: 1 1 200px;
+}
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-section ul li {
+  margin: 5px 0;
+}
+.footer-section a {
+  color: #fff;
+  text-decoration: none;
+}
+.footer-bottom {
+  border-top: 1px solid #444;
+  text-align: center;
+  padding-top: 20px;
+  margin-top: 30px;
+  font-size: 14px;
+}
