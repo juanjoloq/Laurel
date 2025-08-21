@@ -14,7 +14,6 @@ import Diseños from "./pages/Disenos";
 function App() {
   return (
     <>
-      <Navbar />
       <Routes>
         <Route path="/" element={<Laurel />} />
         <Route path="/mujer" element={<Mujer />} />

@@ -1,8 +1,11 @@
 import React from "react";
+import Navbar from "../components/Navbar";
 
 const Contacto = () => {
   return (
-    <section
+    <>
+          <Navbar />
+     <section
       id="contacto"
       style={{
         background: "linear-gradient(135deg, #1f1f1f, #3a3a3a)",
@@ -128,6 +131,7 @@ const Contacto = () => {
         </div>
       </div>
     </section>
+    </>
   );
 };
 

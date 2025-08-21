@@ -39,21 +39,21 @@ function Footer() {
           <ul>
             <li>
               <a href="#">Instagram</a>
-              <img src="img/instagram.png" alt="Instagram" />
+              <img src="./Laurel_files/instagram.png" alt="Instagram" />
             </li>
             <li>
               <a href="#">Facebook</a>
-              <img src="img/facebook-01.png" alt="Facebook" />
+              <img src="./Laurel_files/facebook-01.png" alt="Facebook" />
             </li>
             <li>
               <a href="#">YouTube</a>
-              <img src="img/youtube-01.png" alt="YouTube" />
+              <img src="./Laurel_files/youtube-01.png" alt="YouTube" />
             </li>
           </ul>
         </div>
       </div>
 
-      <div className="footer-bottom">
+      <div className="footer-bottom ">
         <p>
           © 2025 Laurel. Todos los derechos reservados. Diseñado desde Medellín.
         </p>

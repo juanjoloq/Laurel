@@ -1,4 +1,5 @@
 import React from "react";
+import Navbar from "../components/Navbar";
 
 const Hombre = () => {
   return (
@@ -76,6 +77,7 @@ const Hombre = () => {
             </button>
           </div>
         </div>
+        <Navbar />
       </section>
 
       {/* Título */}

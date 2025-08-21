@@ -1,4 +1,5 @@
 import React from "react";
+import Navbar from "../components/Navbar";
 
 
 const Mujer = () => {
@@ -6,7 +7,7 @@ const Mujer = () => {
     <>
       {/* Encabezado con carrusel */}
       <section id="encabezado">
-        <div id="banner" className="container mt-3">
+        <div id="banner">
           <div
             id="carouselExampleIndicators"
             className="carousel slide"
@@ -36,13 +37,13 @@ const Mujer = () => {
             </div>
             <div className="carousel-inner">
               <div className="carousel-item active">
-                <img  className="d-block w-100" alt="Banner 1" />
+                <img src="./Mujer_files/encabezado mujer.jpg"  className="d-block w-100" alt="Banner 1" />
               </div>
               <div className="carousel-item">
-                <img  className="d-block w-100" alt="Banner 2" />
+                <img src="./Mujer_files/encabezado mujer2  - copia.jpg" className="d-block w-100" alt="Banner 2" />
               </div>
               <div className="carousel-item">
-                <img  className="d-block w-100" alt="Banner 3" />
+                <img src="./Mujer_files/encabezado mujer3 .jpg" className="d-block w-100" alt="Banner 3" />
               </div>
             </div>
             <button
@@ -65,6 +66,7 @@ const Mujer = () => {
             </button>
           </div>
         </div>
+        <Navbar />
       </section>
 
       {/* Título */}
@@ -73,43 +75,43 @@ const Mujer = () => {
       {/* Productos */}
       <section id="gris">
         <div id="columna1">
-          <img alt="Producto 1" />
+          <img src="./Mujer_files/jhenifer.jpg" alt="Producto 1" />
           <p>
             Camiseta The Win Mujer - Negra
             <br /> Precio regular $130.000 COP
           </p>
           <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img  alt="Comprar" style={{ width: "200px" }} />
+            <img src="./Mujer_files/boton-09.png" alt="Comprar" />
           </a>
         </div>
         <div id="columna2">
-          <img  alt="Producto 2" />
+          <img src="./Mujer_files/mujer.jpg" alt="Producto 2" />
           <p>
             Chaqueta The Win Mujer - Negra
             <br /> Precio regular $130.000 COP
           </p>
           <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img  alt="Comprar" style={{ width: "200px" }} />
+            <img  src="./Mujer_files/boton-09.png" alt="Comprar"  />
           </a>
         </div>
         <div id="columna3">
-          <img  alt="Producto 3" />
+          <img src="./Mujer_files/jhenifer2.jpg" alt="Producto 3" />
           <p>
             Camiseta The Win Mujer - Negra
             <br /> Precio regular $130.000 COP
           </p>
           <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img alt="Comprar" style={{ width: "200px" }} />
+            <img src="./Mujer_files/boton-09.png" alt="Comprar"  />
           </a>
         </div>
         <div id="columna4">
-          <img  alt="Producto 4" />
+          <img src="./Mujer_files/mariana jimenez.JPG" alt="Producto 4" />
           <p>
             Camiseta The Win Mujer - Blanca
             <br /> Precio regular $130.000 COP
           </p>
           <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img alt="Comprar" style={{ width: "200px" }} />
+            <img src="./Mujer_files/boton-09.png" alt="Comprar"  />
           </a>
         </div>
       </section>
@@ -118,7 +120,7 @@ const Mujer = () => {
       <section id="blanca">
         <h1 style={{ textAlign: "center" }}>Nosotras</h1>
         <div id="noticia">
-          <img alt="Nosotras" />
+          <img src="./Mujer_files/nosotras.jpg" alt="Nosotras" />
         </div>
         <div id="parrafo">
           <p>
@@ -142,21 +144,21 @@ const Mujer = () => {
       <h1 style={{ textAlign: "center" }}>Comentarios</h1>
       <section id="negra">
         <div className="redes">
-          <img alt="Comentario 1" />
+          <img src="./Mujer_files/yo.png" alt="Comentario 1" />
           <p>
             Increíble marca, me sentí totalmente identificado con el diseño y el
             mensaje. ¡Volveré por más prendas sin duda!
           </p>
         </div>
         <div className="redes">
-          <img  alt="Comentario 2" />
+          <img src="./Mujer_files/mariana.png"  alt="Comentario 2" />
           <p>
             La calidad de la prenda es excelente y el diseño refleja perfectamente
             la esencia del barrio. ¡Se nota el amor en cada detalle!
           </p>
         </div>
         <div className="redes">
-          <img alt="Comentario 3" />
+          <img src="./Mujer_files/sofia-01.png" alt="Comentario 3" />
           <p>
             Me encantó la historia detrás de la marca. No es solo ropa, es
             identidad. Felicitaciones por crear algo tan auténtico.

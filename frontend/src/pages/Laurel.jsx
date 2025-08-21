@@ -1,6 +1,7 @@
 // src/pages/Home.jsx
 import React from "react";
 import "../estilos.css";
+import Navbar from "../components/Navbar";
 
 
 function Laurel() {
@@ -88,6 +89,8 @@ function Laurel() {
             </button>
           </div>
         </div>
+
+        <Navbar />
       </section>
 
       {/* 🛍️ Productos */}
@@ -104,7 +107,7 @@ function Laurel() {
           </p>
           <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
             <img
-              src="img/boton-09.png"
+              src="./Laurel_files/boton-09.png"
               alt="Comprar"
               style={{ width: "200px" }}
             />
@@ -120,7 +123,7 @@ function Laurel() {
           </p>
           <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
             <img
-              src="img/boton-09.png"
+              src="./Laurel_files/boton-09.png"
               alt="Comprar"
               style={{ width: "200px" }}
             />
@@ -136,7 +139,7 @@ function Laurel() {
           </p>
           <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
             <img
-              src="img/boton-09.png"
+              src="./Laurel_files/boton-09.png"
               alt="Comprar"
               style={{ width: "200px" }}
             />
@@ -152,7 +155,7 @@ function Laurel() {
           </p>
           <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
             <img
-              src="img/boton-09.png"
+              src="./Laurel_files/boton-09.png"
               alt="Comprar"
               style={{ width: "200px" }}
             />
@@ -165,11 +168,11 @@ function Laurel() {
         <h1 className="text-center">Visión</h1>
 
         <div className="text-center my-4">
-          <img src="img/local.jpg" alt="Local" />
+          <img src="./Laurel_files/local.jpg" alt="Local" />
         </div>
 
         <div className="my-4 text-center">
-          <img src="img/nosotros.jpg" alt="Nosotros" />
+          <img src="./Laurel_files/nosotros.jpg" alt="Nosotros" />
         </div>
 
         <div id="parrafo" className="p-3">
@@ -197,7 +200,7 @@ function Laurel() {
         className="d-flex flex-wrap justify-content-center p-4"
       >
         <div className="redes text-center m-3">
-          <img src="img/yo.png" alt="Comentario 1" />
+          <img src="./Laurel_files/yo.png" alt="Comentario 1" />
           <p>
             Increíble marca, me sentí totalmente identificado con el diseño y el
             mensaje. ¡Volveré por más prendas sin duda!
@@ -205,7 +208,7 @@ function Laurel() {
         </div>
 
         <div className="redes text-center m-3">
-          <img src="img/mariana.png" alt="Comentario 2" />
+          <img src="./Laurel_files/mariana.png" alt="Comentario 2" />
           <p>
             La calidad de la prenda es excelente y el diseño refleja
             perfectamente la esencia del barrio. ¡Se nota el amor en cada
@@ -214,7 +217,7 @@ function Laurel() {
         </div>
 
         <div className="redes text-center m-3">
-          <img src="img/sofia-01.png" alt="Comentario 3" />
+          <img src="./Laurel_files/sofia-01.png" alt="Comentario 3" />
           <p>
             Me encantó la historia detrás de la marca. No es solo ropa, es
             identidad. Felicitaciones por crear algo tan auténtico.
