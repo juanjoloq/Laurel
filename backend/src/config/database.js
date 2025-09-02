@@ -1,6 +1,7 @@
 const { Sequelize } = require("sequelize");
-require("dotenv").config();
+const dotenv = require('dotenv');
 
+dotenv.config();
 const sequelize = new Sequelize(
   process.env.DB_NAME,     // Nombre de la base de datos
   process.env.DB_USER,     // Usuario
@@ -8,7 +9,7 @@ const sequelize = new Sequelize(
   {
     host: process.env.DB_HOST,
     dialect: "mysql",
-    logging: false, // para no ver queries en consola
+    port: process.env.DB_PORT
   }
 );
 

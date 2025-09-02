@@ -1,8 +1,44 @@
-import React from "react";
+import React, { useState } from "react";
 import Navbar from "../components/Navbar";
 
+const productos = [
+  {
+    id: 1,
+    categoria: "mujer",
+    nombre: "Camiseta The Win Mujer - Negra",
+    precio: "130.000 COP",
+    img: "./Mujer_files/jhenifer.jpg",
+  },
+  {
+    id: 2,
+    categoria: "mujer",
+    nombre: "Chaqueta The Win Mujer - Negra",
+    precio: "130.000 COP",
+    img: "./Mujer_files/mujer.jpg",
+  },
+  {
+    id: 3,
+    categoria: "mujer",
+    nombre: "Camiseta The Win Mujer - Negra",
+    precio: "130.000 COP",
+    img: "./Mujer_files/jhenifer2.jpg",
+  },
+  {
+    id: 4,
+    categoria: "mujer",
+    nombre: "Camiseta The Win Mujer - Blanca",
+    precio: "130.000 COP",
+    img: "./Mujer_files/mariana jimenez.JPG",
+  },
+];
 
 const Mujer = () => {
+    const [busqueda, setBusqueda] = useState("");
+  
+    // Filtrar productos según lo que el usuario escribe
+    const productosFiltrados = productos.filter((prod) =>
+      prod.nombre.toLowerCase().includes(busqueda.toLowerCase())
+    );
   return (
     <>
       {/* Encabezado con carrusel */}
@@ -70,55 +106,51 @@ const Mujer = () => {
       </section>
 
       {/* Título */}
-      <h1 style={{ textAlign: "center" }}>Mujer - Estilo con voz propia</h1>
+      <h1 className="text-center" >Mujer - Estilo con voz propia</h1>
 
-      {/* Productos */}
-      <section id="gris">
-        <div id="columna1">
-          <img src="./Mujer_files/jhenifer.jpg" alt="Producto 1" />
-          <p>
-            Camiseta The Win Mujer - Negra
-            <br /> Precio regular $130.000 COP
-          </p>
-          <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img src="./Mujer_files/boton-09.png" alt="Comprar" />
-          </a>
-        </div>
-        <div id="columna2">
-          <img src="./Mujer_files/mujer.jpg" alt="Producto 2" />
-          <p>
-            Chaqueta The Win Mujer - Negra
-            <br /> Precio regular $130.000 COP
-          </p>
-          <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img  src="./Mujer_files/boton-09.png" alt="Comprar"  />
-          </a>
-        </div>
-        <div id="columna3">
-          <img src="./Mujer_files/jhenifer2.jpg" alt="Producto 3" />
-          <p>
-            Camiseta The Win Mujer - Negra
-            <br /> Precio regular $130.000 COP
-          </p>
-          <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img src="./Mujer_files/boton-09.png" alt="Comprar"  />
-          </a>
-        </div>
-        <div id="columna4">
-          <img src="./Mujer_files/mariana jimenez.JPG" alt="Producto 4" />
-          <p>
-            Camiseta The Win Mujer - Blanca
-            <br /> Precio regular $130.000 COP
-          </p>
-          <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img src="./Mujer_files/boton-09.png" alt="Comprar"  />
-          </a>
-        </div>
+   {/* Input de búsqueda */}
+      <div className="d-flex justify-content-center my-4">
+        <input
+          type="text"
+          placeholder="Buscar producto por nombre..."
+          value={busqueda}
+          onChange={(e) => setBusqueda(e.target.value)}
+          style={{ padding: "10px", width: "300px", fontSize: "16px" }}
+        />
+      </div>
+
+      {/* Mostrar productos filtrados */}
+      <section id="gris" className="d-flex flex-wrap justify-content-center p-4">
+        {productosFiltrados.length > 0 ? (
+          productosFiltrados.map((producto) => (
+            <div key={producto.id} id="columnas" className="text-center m-3">
+              <img
+                id="columnas-imagen"
+                src={producto.img}
+                alt={producto.nombre}
+              />
+              <p>
+                {producto.nombre}
+                <br />
+                Precio regular ${producto.precio}
+              </p>
+              <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
+                <img
+                  src="./Hombre_files/boton-09.png"
+                  alt="Comprar"
+                  className="img-fluid"
+                />
+              </a>
+            </div>
+          ))
+        ) : (
+          <p>No se encontraron productos que coincidan con la búsqueda.</p>
+        )}
       </section>
 
       {/* Nosotras */}
+      <h1 id="blancah1">Nosotras</h1>
       <section id="blanca">
-        <h1 style={{ textAlign: "center" }}>Nosotras</h1>
         <div id="noticia">
           <img src="./Mujer_files/nosotras.jpg" alt="Nosotras" />
         </div>
@@ -141,7 +173,7 @@ const Mujer = () => {
       </section>
 
       {/* Comentarios */}
-      <h1 style={{ textAlign: "center" }}>Comentarios</h1>
+      <h1 id="negrah1">Comentarios</h1>
       <section id="negra">
         <div className="redes">
           <img src="./Mujer_files/yo.png" alt="Comentario 1" />

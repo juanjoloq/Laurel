@@ -98,8 +98,8 @@ function Laurel() {
         id="gris"
         className="d-flex flex-wrap justify-content-center p-4"
       >
-        <div id="columna1" className="text-center m-3">
-          <img src="./Laurel_files/columna1.jpg" alt="Producto 1" />
+        <div id="columnas" className="text-center m-3">
+          <img id="columnas-imagen" src="./Laurel_files/columna1.jpg" alt="Producto 1" />
           <p>
             Over The Win Mujer - Amarillo/Negro
             <br />
@@ -109,13 +109,12 @@ function Laurel() {
             <img
               src="./Laurel_files/boton-09.png"
               alt="Comprar"
-              style={{ width: "200px" }}
             />
           </a>
         </div>
 
-        <div id="columna2" className="text-center m-3">
-          <img src="./Laurel_files/santi.jpg" alt="Producto 2" />
+        <div id="columnas" className="text-center m-3">
+          <img id="columnas-imagen" src="./Laurel_files/santi.jpg" alt="Producto 2" />
           <p>
             Chaqueta The Win Hombre - Negra
             <br />
@@ -125,13 +124,13 @@ function Laurel() {
             <img
               src="./Laurel_files/boton-09.png"
               alt="Comprar"
-              style={{ width: "200px" }}
+              className="img-fluid"
             />
           </a>
         </div>
 
-        <div id="columna3" className="text-center m-3">
-          <img src="./Laurel_files/neve.jpg" alt="Producto 3" />
+        <div id="columnas" className="text-center m-3">
+          <img id="columnas-imagen" src="./Laurel_files/neve.jpg" alt="Producto 3" />
           <p>
             Oversized The Win Hombre - Negra
             <br />
@@ -141,13 +140,13 @@ function Laurel() {
             <img
               src="./Laurel_files/boton-09.png"
               alt="Comprar"
-              style={{ width: "200px" }}
+              className="img-fluid"
             />
           </a>
         </div>
 
-        <div id="columna4" className="text-center m-3">
-          <img src="./Laurel_files/jheni.jpg" alt="Producto 4" />
+        <div id="columnas" className="text-center m-3">
+          <img id="columnas-imagen" src="./Laurel_files/jheni.jpg" alt="Producto 4" />
           <p>
             Oversized The Win Mujer - Negra
             <br />
@@ -157,22 +156,17 @@ function Laurel() {
             <img
               src="./Laurel_files/boton-09.png"
               alt="Comprar"
-              style={{ width: "200px" }}
+              className="img-fluid"
             />
           </a>
         </div>
       </section>
 
       {/* 👀 Visión */}
-      <section id="blanca" className="p-4">
-        <h1 className="text-center">Visión</h1>
-
+      <h1 id="blancah1" className="text-center">Visión</h1>
+      <section id="blanca">
         <div className="text-center my-4">
-          <img src="./Laurel_files/local.jpg" alt="Local" />
-        </div>
-
-        <div className="my-4 text-center">
-          <img src="./Laurel_files/nosotros.jpg" alt="Nosotros" />
+          <img src="./Laurel_files/Nosto.jpg" alt="Local y Nosotros" />
         </div>
 
         <div id="parrafo" className="p-3">
@@ -194,10 +188,9 @@ function Laurel() {
       </section>
 
       {/* 💬 Comentarios */}
-      <h1 className="text-center">Comentarios</h1>
+      <h1 id="negrah1">Comentarios</h1>
       <section
         id="negra"
-        className="d-flex flex-wrap justify-content-center p-4"
       >
         <div className="redes text-center m-3">
           <img src="./Laurel_files/yo.png" alt="Comentario 1" />

@@ -1,5 +1,7 @@
 // src/components/Footer.jsx
 import React from "react";
+import { Instagram, Facebook, Youtube, Mail, Smartphone, MapPin} from 'lucide-react';
+
 
 function Footer() {
   return (
@@ -28,9 +30,9 @@ function Footer() {
         {/* Contacto */}
         <div className="footer-section">
           <h3>Contáctanos</h3>
-          <p>📧 contacto@laurel.co</p>
-          <p>📱 +573147958826</p>
-          <p>📍 Medellín, Laureles</p>
+          <p><Mail /> contacto@laurel.co</p>
+          <p><Smartphone /> +573147958826</p>
+          <p><MapPin /> Medellín, Laureles</p>
         </div>
 
         {/* Redes sociales */}
@@ -38,18 +40,21 @@ function Footer() {
           <h3>Síguenos</h3>
           <ul>
             <li>
-              <a href="#">Instagram</a>
-              <img src="./Laurel_files/instagram.png" alt="Instagram" />
-            </li>
-            <li>
-              <a href="#">Facebook</a>
-              <img src="./Laurel_files/facebook-01.png" alt="Facebook" />
-            </li>
-            <li>
-              <a href="#">YouTube</a>
-              <img src="./Laurel_files/youtube-01.png" alt="YouTube" />
-            </li>
-          </ul>
+            <a href="#">
+              <Instagram /> Instagram 
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <Facebook /> Facebook 
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <Youtube /> YouTube 
+            </a>
+          </li>
+        </ul>
         </div>
       </div>
 
