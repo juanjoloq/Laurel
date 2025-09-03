@@ -2,20 +2,21 @@
   margin: 0;
   text-decoration: none;
   list-style: none;
+  box-sizing: border-box;
 }
 body {
   font-family: Arial, sans-serif;
+  line-height: 1.5;
 }
 
-/* Secciones principales */
 #encabezado {
   width: 100%;
-  height: 500px;
+  min-height: 350px;
   margin: 0 auto;
 }
 #gris {
   width: 100%;
-  height: 550px;
+  min-height: 550px;
   margin: 0 auto;
   padding: 50px 0 0 0;
 }
@@ -24,30 +25,33 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
   width: 100%;
-  height: 600px;
+  min-height: 600px;
   margin: 0 auto;
-  padding-bottom: 50px;
+  padding: 50px 20px;
+  gap: 20px;
 }
 
-#blancah1{
+#blancah1 {
   margin-bottom: 0;
   text-align: center;
-  margin-top: 100px;
+  margin-top: 40px;
 }
-
 
 #negra {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
+  flex-wrap: wrap;
   width: 100%;
-  height: 400px;
+  min-height: 400px;
   margin: 0 auto;
-  padding: 50px;
+  padding: 50px 20px;
+  gap: 20px;
 }
 
-#negrah1{
+#negrah1 {
   text-align: center;
 }
 
@@ -59,7 +63,6 @@ footer {
   padding: 40px 20px 5px 20px;
 }
 
-/* Banner y menú */
 #banner {
   position: relative;
   width: 100%;
@@ -67,65 +70,60 @@ footer {
 
 #banner img {
   width: 100%;
-  height: 400px;
+  height: auto;
+  object-fit: cover;
 }
 
 #menu {
   width: 100%;
-  height: 200px;
+  height: auto;
 }
 
-/* Columnas productos */
+
 #columnas {
   text-align: center;
   width: 280px;
-  height: 370px;
-  margin: 0px 0 0px 100px;
-  float: left;
+  height: auto;
+  margin: 20px;
+  display: inline-block;
+  vertical-align: top;
 }
 
-#columnas-imagen{
-  width: 200px;
-  height: 300px;
+#columnas-imagen {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
 }
 
-/* Visión y Nosotros */
-#links {
-  width: 250px;
-  height: 300px;
-  margin: 0px 0 0 100px;
-  float: left;
-}
-#noticia {
-  width: 240px;
-  height: 300px;
-  margin: 0px 0 0 100px;
-  float: left;
-}
+#links, 
+#noticia, 
 #parrafo {
-  width: 500px;
-  height: 300px;
-  margin: 0px 0 0 100px;
-  float: left;
+  min-height: 300px;
+  margin: 20px;
+  display: inline-block;
+  vertical-align: top;
 }
 
-/* Comentarios */
+#parrafo {
+  max-width: 500px;
+}
+
 .redes {
   display: grid;
   justify-items: center;
   width: 250px;
-  height: 250px;
-  margin: 0px 0 0 100px;
-  float: left;
+  height: auto;
+  margin: 20px;
 }
+
 #gris h1 {
   color: aliceblue;
 }
 #negra h1 {
-  padding: 40px 0 0 0;
+  padding: 20px 0;
 }
 
-/* Footer */
+
 .footer-container {
   display: flex;
   flex-wrap: wrap;
@@ -156,12 +154,6 @@ footer {
   margin-top: 30px;
   font-size: 14px;
 }
-
-
-
-/* FORMULARIO  */
-
-/* Contacto.css */
 
 .form-container {
   background-color: #4e4e4e;
@@ -214,4 +206,75 @@ footer {
 
 .submit-button:hover {
   background-color: #35482e;
+}
+
+
+
+@media (max-width: 992px) {
+  #blanca, #negra {
+    flex-direction: column;
+    min-height: auto;
+    text-align: center;
+    padding: 20px;
+  }
+
+  #banner img {
+    height: auto;
+  }
+
+  #columnas {
+    width: 45%;
+    margin: 10px auto;
+  }
+}
+
+
+@media (max-width: 768px) {
+  #columnas,
+  #links,
+  #noticia,
+  #parrafo,
+  .redes {
+    width: 90%;
+    margin: 15px auto;
+    display: block;
+  }
+
+  #blancah1, #negrah1 {
+    margin-top: 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  #encabezado {
+    min-height: auto;
+  }
+
+  #gris, #blanca, #negra {
+    padding: 20px 10px;
+    min-height: auto;
+  }
+
+  #columnas {
+    width: 100%;
+  }
+
+  #columnas-imagen {
+    width: 100%;
+    height: auto;
+  }
+
+  .form-container {
+    padding: 1rem;
+  }
+
+  .form-title {
+    font-size: 1.2rem;
+  }
 }

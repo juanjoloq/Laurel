@@ -40,17 +40,17 @@ function Footer() {
           <h3>Síguenos</h3>
           <ul>
             <li>
-            <a href="#">
+            <a href="https://www.instagram.com">
               <Instagram /> Instagram 
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="https://www.facebook.com">
               <Facebook /> Facebook 
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="https://www.youtube.com">
               <Youtube /> YouTube 
             </a>
           </li>

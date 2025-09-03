@@ -136,9 +136,9 @@ const Hombre = () => {
       <section id="gris" className="d-flex flex-wrap justify-content-center p-4">
         {productosFiltrados.length > 0 ? (
           productosFiltrados.map((producto) => (
-            <div key={producto.id} id="columnas" className="text-center m-3">
+            <div key={producto.id} className="columnas text-center m-3">
               <img
-                id="columnas-imagen"
+                className="columnas-imagen img-fluid"
                 src={producto.img}
                 alt={producto.nombre}
               />

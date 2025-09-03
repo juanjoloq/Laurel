@@ -1,10 +1,47 @@
 // src/pages/Home.jsx
-import React from "react";
+import React, { useState } from "react";
 import "../estilos.css";
 import Navbar from "../components/Navbar";
 
+const productos = [
+  {
+    id: 1,
+    categoria: "general",
+    nombre: "Over The Win Mujer - Amarillo/Negro",
+    precio: "130.000 COP",
+    img: "./Laurel_files/columna1.jpg",
+  },
+  {
+    id: 2,
+    categoria: "general",
+    nombre: "Chaqueta The Win Hombre - Negra",
+    precio: "130.000 COP",
+    img: "./Laurel_files/santi.jpg",
+  },
+  {
+    id: 3,
+    categoria: "general",
+    nombre: "Oversized The Win Hombre - Negra",
+    precio: "130.000 COP",
+    img: "./Laurel_files/neve.jpg",
+  },
+  {
+    id: 4,
+    categoria: "general",
+    nombre: "Oversized The Win Mujer - Negra",
+    precio: "130.000 COP",
+    img: "./Laurel_files/jheni.jpg",
+  },
+];
 
 function Laurel() {
+  const [busqueda, setBusqueda] = useState("");
+  
+    // Filtrar productos según lo que el usuario escribe
+    const productosFiltrados = productos.filter((prod) =>
+      prod.nombre.toLowerCase().includes(busqueda.toLowerCase())
+    );
+
   return (
     <div>
       {/* 🖼️ Carrusel */}
@@ -94,79 +131,52 @@ function Laurel() {
       </section>
 
       {/* 🛍️ Productos */}
-      <section
-        id="gris"
-        className="d-flex flex-wrap justify-content-center p-4"
-      >
-        <div id="columnas" className="text-center m-3">
-          <img id="columnas-imagen" src="./Laurel_files/columna1.jpg" alt="Producto 1" />
-          <p>
-            Over The Win Mujer - Amarillo/Negro
-            <br />
-            Precio regular $130.000 COP
-          </p>
-          <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img
-              src="./Laurel_files/boton-09.png"
-              alt="Comprar"
-            />
-          </a>
-        </div>
+      {/* Input de búsqueda */}
+      <div className="d-flex justify-content-center my-4">
+        <input
+          type="text"
+          placeholder="Buscar producto por nombre..."
+          value={busqueda}
+          onChange={(e) => setBusqueda(e.target.value)}
+          style={{ padding: "10px", width: "300px", fontSize: "16px" }}
+        />
+      </div>
 
-        <div id="columnas" className="text-center m-3">
-          <img id="columnas-imagen" src="./Laurel_files/santi.jpg" alt="Producto 2" />
-          <p>
-            Chaqueta The Win Hombre - Negra
-            <br />
-            Precio regular $130.000 COP
-          </p>
-          <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img
-              src="./Laurel_files/boton-09.png"
-              alt="Comprar"
-              className="img-fluid"
-            />
-          </a>
-        </div>
-
-        <div id="columnas" className="text-center m-3">
-          <img id="columnas-imagen" src="./Laurel_files/neve.jpg" alt="Producto 3" />
-          <p>
-            Oversized The Win Hombre - Negra
-            <br />
-            Precio regular $130.000 COP
-          </p>
-          <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img
-              src="./Laurel_files/boton-09.png"
-              alt="Comprar"
-              className="img-fluid"
-            />
-          </a>
-        </div>
-
-        <div id="columnas" className="text-center m-3">
-          <img id="columnas-imagen" src="./Laurel_files/jheni.jpg" alt="Producto 4" />
-          <p>
-            Oversized The Win Mujer - Negra
-            <br />
-            Precio regular $130.000 COP
-          </p>
-          <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
-            <img
-              src="./Laurel_files/boton-09.png"
-              alt="Comprar"
-              className="img-fluid"
-            />
-          </a>
-        </div>
+      {/* Mostrar productos filtrados */}
+      <section id="gris" className="d-flex flex-wrap justify-content-center p-4">
+        {productosFiltrados.length > 0 ? (
+          productosFiltrados.map((producto) => (
+            <div key={producto.id} className="columnas text-center m-3">
+              <img
+                className="columnas-imagen img-fluid"
+                src={producto.img}
+                alt={producto.nombre}
+              />
+              <p>
+                {producto.nombre}
+                <br />
+                Precio regular ${producto.precio}
+              </p>
+              <a href="http://wa.me/573147958826" target="_blank" rel="noreferrer">
+                <img
+                  src="./Hombre_files/boton-09.png"
+                  alt="Comprar"
+                  className="img-fluid"
+                />
+              </a>
+            </div>
+          ))
+        ) : (
+          <p>No se encontraron productos que coincidan con la búsqueda.</p>
+        )}
       </section>
+
 
       {/* 👀 Visión */}
       <h1 id="blancah1" className="text-center">Visión</h1>
       <section id="blanca">
         <div className="text-center my-4">
-          <img src="./Laurel_files/Nosto.jpg" alt="Local y Nosotros" />
+          <img src="./Laurel_files/Nosto.jpg" alt="Local y Nosotros" className="img-fluid" />
         </div>
 
         <div id="parrafo" className="p-3">
